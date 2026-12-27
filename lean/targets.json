@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-143117-4AD2-SixQubitAxesEqualityAndTightFrame",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d3c6ae68b558960c1c407b2f457557ba84856c760a525a2a3f0574e728ae9cd8",
+      "source": {
+        "revision": "c81d77bf4072f36253d4eec78fbdb22aee9a0ba5",
+        "path": "README.md",
+        "sha256": "577fb6d5d29981cbac6ded682ecfee19613977cd0bc65a810683094f3a2ce70a",
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Theorem 5.3, equality statement and equation 5.10, page 17",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a nonzero sextuple, $L=6M/\\sqrt{10}$ holds exactly when the vectors have the same positive length and every signed sum of the unit directions has squared length at most ten. In the equality case the unit directions have frame operator $2I_3$.",
+          "title": "Equality and the tight-frame condition for six Bloch axes",
+          "value": "The exact equality conditions isolate which six unit axes can maximize incompatibility and imply that their frame operator is twice the identity."
+        },
+        "zh": {
+          "statement": "对非零六元组，$L=6M/\\sqrt{10}$ 当且仅当六个向量有相同的正长度，且单位方向的任意带符号和的长度平方至多为十。取等时，单位方向的框架算子等于 $2I_3$。",
+          "title": "六条布洛赫轴的取等与紧框架条件",
+          "value": "刻画何时可达到六设置的界，并确定单位最优方向的框架算子。"
+        }
+      }
+    }
+  }
 }
