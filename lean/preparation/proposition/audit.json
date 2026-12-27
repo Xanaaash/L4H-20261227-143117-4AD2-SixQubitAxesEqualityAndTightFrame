@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero tuple is deliberately excluded, since a positive common length could not represent it. For ell>0 rescaling all x_i preserves the norm equality; the directions and their frame are unchanged. Tight frame alone is not substituted for the all-sign bound.",
+      "clause": "claim-1",
+      "conclusion": "The equivalence retains both equal-positive-length and full sign conditions. The source necessity and sufficiency arguments apply to every tuple in this domain.",
+      "definitions": "A common positive ell with unit u_i and x_i=ell*u_i is exactly the source equal-positive-length condition. The squared bound for all signed unit sums is equivalent to the source norm bound by sqrt(10).",
+      "dependencies": "Necessary and sufficient equality conditions: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. Both directions use the sharp six-vector inequality; necessity also uses equality in the two Cauchy-Schwarz steps, and sufficiency retains every sign bound.",
+      "hypotheses": "The nonzero guard governs both the equivalence and the tight-frame consequence. Equal lengths and the all-sign bound are on the right side of the equivalence, not assumed before the equality assertion.",
+      "nonvacuity": "Every positive multiple of the tetrahedral tuple satisfies the conditions. Conversely the unit tuple (e1,e1,e2,e2,e3,e3) has frame 2I but an all-plus signed-sum square of twelve, demonstrating why the full sign bound must be retained.",
+      "quantifiers": "For each nonzero x the equality is equivalent to existence of a positive common length and unit decomposition satisfying all64 squared signed-sum bounds.",
+      "scope_and_credit": "Theorem5.3, equality statement on page17 and its necessity/sufficiency proof on page18, provides the equivalence and frame consequence. The target concerns homogeneous equality configurations; it is not itself the later uniqueness classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero tuple is deliberately excluded, since a positive common length could not represent it. For ell>0 rescaling all x_i preserves the norm equality; the directions and their frame are unchanged. Tight frame alone is not substituted for the all-sign bound.",
+      "clause": "claim-2",
+      "conclusion": "The unit outer products sum to twice the identity. This is a consequence of equality in the PSD trace-rank Cauchy-Schwarz step, not a replacement for the sign condition.",
+      "definitions": "A common positive ell with unit u_i and x_i=ell*u_i is exactly the source equal-positive-length condition. The squared bound for all signed unit sums is equivalent to the source norm bound by sqrt(10).",
+      "dependencies": "Tight-frame consequence: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. Both directions use the sharp six-vector inequality; necessity also uses equality in the two Cauchy-Schwarz steps, and sufficiency retains every sign bound.",
+      "hypotheses": "The nonzero guard governs both the equivalence and the tight-frame consequence. Equal lengths and the all-sign bound are on the right side of the equivalence, not assumed before the equality assertion.",
+      "nonvacuity": "Every positive multiple of the tetrahedral tuple satisfies the conditions. Conversely the unit tuple (e1,e1,e2,e2,e3,e3) has frame 2I but an all-plus signed-sum square of twelve, demonstrating why the full sign bound must be retained.",
+      "quantifiers": "Under equality, every positive common length and unit decomposition of that same nonzero x has the claimed frame operator.",
+      "scope_and_credit": "Theorem5.3, equality statement on page17 and its necessity/sufficiency proof on page18, provides the equivalence and frame consequence. The target concerns homogeneous equality configurations; it is not itself the later uniqueness classification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a1136dbbb28c8fd1ecf68ec94448e1accca0c87e45c1d373a893a682ba424d4c",
+  "repository": "lean4human/L4H-20261227-143117-4AD2-SixQubitAxesEqualityAndTightFrame",
+  "reviewer_operation": "site-review-UdvRVTllMHEv_yeXCJgbh2tfLEun9g1p2nbzejDGjzI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target keeps both directions of the equality characterization, the positive common scale, every signed unit-sum constraint and the additional tight-frame conclusion. Its parentheses place the equivalence entirely under the nonzero premise. All consistent decompositions are covered in the frame implication; none is chosen to make that consequence vacuous.",
+  "source_digest": "577fb6d5d29981cbac6ded682ecfee19613977cd0bc65a810683094f3a2ce70a",
+  "target_id": "proposition"
+}
