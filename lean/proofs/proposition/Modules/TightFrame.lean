@@ -236,7 +236,15 @@ theorem sufficient (fac : Contract) {x u : Family} {a : ℝ} (ha : 0 < a)
   rw [length_eq ha hu] at d ⊢
   linarith
 
-theorem result (fac : Contract) : wishpool_target_prop := by
+theorem result (fac : Contract) : (∀ x : Fin 6 → Fin 3 → ℝ, x ≠ 0 →
+         (lengthSum x = (6 / Real.sqrt 10) * biggest x ↔
+           ∃ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell ∧
+             (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) ∧
+             ∀ e, vdot (vsum u e) (vsum u e) ≤ 10) ∧
+         (lengthSum x = (6 / Real.sqrt 10) * biggest x →
+           ∀ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell →
+             (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) →
+             frame u (fun _ => 1) = (2 : ℝ) • 1)) := by
   intro x hx
   constructor
   · constructor
@@ -278,7 +286,15 @@ theorem result (fac : Contract) : wishpool_target_prop := by
 
 theorem of_elliptope (h : ∀ X : Matrix (Fin 6) (Fin 6) ℝ,
     X.PosSemidef → (∀ i, X i i = 1) → cut ((1/3 : ℝ) • 1 + (2/3 : ℝ) • X)) :
-    wishpool_target_prop := by
+    (∀ x : Fin 6 → Fin 3 → ℝ, x ≠ 0 →
+         (lengthSum x = (6 / Real.sqrt 10) * biggest x ↔
+           ∃ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell ∧
+             (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) ∧
+             ∀ e, vdot (vsum u e) (vsum u e) ≤ 10) ∧
+         (lengthSum x = (6 / Real.sqrt 10) * biggest x →
+           ∀ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell →
+             (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) →
+             frame u (fun _ => 1) = (2 : ℝ) • 1)) := by
   apply result
   intro u hu
   let A : Matrix (Fin 6) (Fin 3) ℝ := u
