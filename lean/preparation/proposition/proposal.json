@@ -1,0 +1,82 @@
+{
+  "clauses": [
+    {
+      "excerpt": "equality holds in (5.9) if and only if",
+      "id": "claim-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ x : Fin 6 → Fin 3 → ℝ, x ≠ 0 →\n    (lengthSum x = (6 / Real.sqrt 10) * biggest x ↔\n      ∃ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell ∧\n        (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) ∧\n        ∀ e, vdot (vsum u e) (vsum u e) ≤ 10) ∧\n    (lengthSum x = (6 / Real.sqrt 10) * biggest x →\n      ∀ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell →\n        (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) →\n        frame u (fun _ => 1) = (2 : ℝ) • 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the unit vectors form a tight frame",
+      "id": "claim-2",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ x : Fin 6 → Fin 3 → ℝ, x ≠ 0 →\n    (lengthSum x = (6 / Real.sqrt 10) * biggest x ↔\n      ∃ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell ∧\n        (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) ∧\n        ∀ e, vdot (vsum u e) (vsum u e) ≤ 10) ∧\n    (lengthSum x = (6 / Real.sqrt 10) * biggest x →\n      ∀ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell →\n        (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) →\n        frame u (fun _ => 1) = (2 : ℝ) • 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c81d77bf4072f36253d4eec78fbdb22aee9a0ba5",
+  "reading": {
+    "en": {
+      "contribution": "The exact equality conditions isolate which six unit axes can maximize incompatibility and imply that their frame operator is twice the identity.",
+      "credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+      "motivation": "Equality and the tight-frame condition for six Bloch axes",
+      "statement": "For a nonzero sextuple, $L=6M/\\sqrt{10}$ holds exactly when the vectors have the same positive length and every signed sum of the unit directions has squared length at most ten. In the equality case the unit directions have frame operator $2I_3$.",
+      "title": "Equality and the tight-frame condition for six Bloch axes"
+    },
+    "zh": {
+      "contribution": "刻画何时可达到六设置的界，并确定单位最优方向的框架算子。",
+      "credit": "Ion Nechita 与 Monique Laurent，2026 年 12 月关于最不相容二元量子比特测量的预印本，arXiv 第一版。",
+      "motivation": "六条布洛赫轴的取等与紧框架条件",
+      "statement": "对非零六元组，$L=6M/\\sqrt{10}$ 当且仅当六个向量有相同的正长度，且单位方向的任意带符号和的长度平方至多为十。取等时，单位方向的框架算子等于 $2I_3$。",
+      "title": "六条布洛赫轴的取等与紧框架条件"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-143117-4AD2-SixQubitAxesEqualityAndTightFrame",
+  "review_scope": {
+    "boundary_cases": "The zero tuple is excluded from the classification. The explicit tetrahedron edge directions in Proposition 5.4 satisfy the equality conditions.",
+    "correspondence": {
+      "conclusion": "For a nonzero sextuple, $L=6M/\\sqrt{10}$ holds exactly when the vectors have the same positive length and every signed sum of the unit directions has squared length at most ten. In the equality case the unit directions have frame operator $2I_3$.",
+      "correspondence": "The exact equality conditions isolate which six unit axes can maximize incompatibility and imply that their frame operator is twice the identity.",
+      "definitions": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+      "hypotheses": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+      "reviewer": "site-review-UdvRVTllMHEv_yeXCJgbh2tfLEun9g1p2nbzejDGjzI",
+      "scope": "Section 5, Theorem 5.3, equality statement and equation 5.10, page 17",
+      "source_statement": "For a nonzero sextuple, $L=6M/\\sqrt{10}$ holds exactly when the vectors have the same positive length and every signed sum of the unit directions has squared length at most ten. In the equality case the unit directions have frame operator $2I_3$."
+    },
+    "dependencies": "The author proof uses equality in Cauchy–Schwarz for lengths and for the eigenvalues of the frame operator.",
+    "domains": "For a family of vectors in $\\mathbb R^3$, let $L$ be the sum of their lengths, $Q$ the sum of their squared lengths, and $M$ the largest length of a signed sum. There are exactly six vectors.",
+    "nonvacuity": "The zero tuple is excluded from the classification. The explicit tetrahedron edge directions in Proposition 5.4 satisfy the equality conditions.",
+    "preparer": "site-publication-c81d77bf4072f36253d4eec78fbdb22aee9a0ba5",
+    "reviewer": "site-review-UdvRVTllMHEv_yeXCJgbh2tfLEun9g1p2nbzejDGjzI",
+    "source_sha256": "577fb6d5d29981cbac6ded682ecfee19613977cd0bc65a810683094f3a2ce70a",
+    "target_digest": "d3c6ae68b558960c1c407b2f457557ba84856c760a525a2a3f0574e728ae9cd8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ion Nechita",
+      "Monique Laurent"
+    ],
+    "locator": "Section 5, Theorem 5.3, equality statement and equation 5.10, page 17",
+    "path": "README.md",
+    "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+    "revision": "c81d77bf4072f36253d4eec78fbdb22aee9a0ba5",
+    "sha256": "577fb6d5d29981cbac6ded682ecfee19613977cd0bc65a810683094f3a2ce70a"
+  },
+  "source_digest": "577fb6d5d29981cbac6ded682ecfee19613977cd0bc65a810683094f3a2ce70a",
+  "sources": {
+    "README.md": {
+      "sha256": "577fb6d5d29981cbac6ded682ecfee19613977cd0bc65a810683094f3a2ce70a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef vdot (u v : Fin 3 → ℝ) : ℝ := ∑ k, u k * v k\nnoncomputable def vlen (u : Fin 3 → ℝ) : ℝ := Real.sqrt (vdot u u)\ndef sgn (b : Bool) : ℝ := if b then 1 else -1\ndef vsum {g : ℕ} (x : Fin g → Fin 3 → ℝ) (e : Fin g → Bool) : Fin 3 → ℝ :=\n  fun k => ∑ i, sgn (e i) * x i k\nnoncomputable def biggest {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  Finset.univ.sup' ⟨fun _ => false, Finset.mem_univ _⟩ (fun e => vlen (vsum x e))\nnoncomputable def lengthSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vlen (x i)\ndef quadSum {g : ℕ} (x : Fin g → Fin 3 → ℝ) : ℝ :=\n  ∑ i, vdot (x i) (x i)\ndef frame {g : ℕ} (v : Fin g → Fin 3 → ℝ) (ell : Fin g → ℝ) :\n    Matrix (Fin 3) (Fin 3) ℝ :=\n  fun k l => ∑ i, ell i * v i k * v i l\ndef cut {g : ℕ} (C : Matrix (Fin g) (Fin g) ℝ) : Prop :=\n  ∃ w : (Fin g → Bool) → ℝ, (∀ s, 0 ≤ w s) ∧ (∑ s, w s) = 1 ∧\n    ∀ i j, C i j = ∑ s, w s * sgn (s i) * sgn (s j)\ndef corr {g r : ℕ} (v : Fin g → Fin r → ℝ) : Matrix (Fin g) (Fin g) ℝ :=\n  fun i j => ∑ k, v i k * v j k\ndef wishpool_target_prop : Prop :=\n  ∀ x : Fin 6 → Fin 3 → ℝ, x ≠ 0 →\n    (lengthSum x = (6 / Real.sqrt 10) * biggest x ↔\n      ∃ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell ∧\n        (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) ∧\n        ∀ e, vdot (vsum u e) (vsum u e) ≤ 10) ∧\n    (lengthSum x = (6 / Real.sqrt 10) * biggest x →\n      ∀ (ell : ℝ) (u : Fin 6 → Fin 3 → ℝ), 0 < ell →\n        (∀ i, vdot (u i) (u i) = 1 ∧ x i = ell • u i) →\n        frame u (fun _ => 1) = (2 : ℝ) • 1)\n",
+    "state": "preparing",
+    "target_digest": "d3c6ae68b558960c1c407b2f457557ba84856c760a525a2a3f0574e728ae9cd8"
+  },
+  "target_id": "proposition"
+}
